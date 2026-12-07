@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aurora Art Museum</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <style>
+        body {
+            background-color: #DCF0F6;
+        }
+        .museum-layout {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            margin-top: 20px;
+        }
+        main.carousel-layout {
+            flex: 3;
+            margin-right: 20px;
+        }
+        aside {
+            flex: 1;
+            background-color: #79b0bb;
+            padding: 15px;
+            border-radius: 5px;
+        }
+    </style>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <a class="navbar-brand" href="index.html" aria-label="Aurora Art Museum home">
+    <img src="images/logo3.png" alt="Aurora Art Museum" class="navbar-logo">
+  </a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="navbarNavDropdown">
+    <ul class="navbar-nav">
+      <li class="nav-item active">
+        <a class="nav-link active" href="index.html" aria-current="page">Home <span class="visually-hidden">(current)</span></a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="visit.html">Visit</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="exhibitions.html">Exhibitions</a>
+      </li>
+      <li class="nav-item dropdown">
+        <button class="nav-link dropdown-toggle btn btn-link" type="button" id="navbarDropdownMenuLink" data-bs-toggle="dropdown" aria-expanded="false">
+          Collections
+        </button>
+        <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+          <a class="dropdown-item" href="artist-profiles.html">Artist Profiles</a>
+        </div>
+      </li>
+      <li class="nav-item dropdown">
+        <button class="nav-link dropdown-toggle btn btn-link" type="button" id="navbarEventsDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+          Events
+        </button>
+        <div class="dropdown-menu" aria-labelledby="navbarEventsDropdown">
+          <a class="dropdown-item" href="learn.html">Learn</a>
+          <a class="dropdown-item" href="join-give.html">Join & Give</a>
+          <a class="dropdown-item" href="about.html">About</a>
+        </div>
+      </li>
+    </ul>
+    <a class="btn navbar-ticket-button ms-lg-auto mt-3 mt-lg-0" href="visit.html">Get Tickets</a>
+  </div>
+</nav>
+    </header>
+    <div class="museum-layout">
+    <main class="carousel-layout">
+      <div class="carousel-content">
+       <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel" aria-label="Museum artwork">
+  <div class="carousel-heading">
+    <h1>Welcome to the</h1>
+    <h2>Aurora Art Museum</h2>
+  </div>
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="images/understanding-abstract-art.png" class="d-block w-100" alt="Colorful geometric abstract artwork">
+    </div>
+    <div class="carousel-item">
+      <img src="images/images%20(11).png" class="d-block w-100" alt="Black and white abstract line artwork">
+    </div>
+    <div class="carousel-item">
+      <img src="images/images%20(3).png" class="d-block w-100" alt="Blue abstract painting with a red tree">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+<div class="image-container">
+        <img src="images/images%20(8).png" class="below-carousel-image" alt="Colorful abstract artwork in red, orange, teal, and brown">
+        <div class="overlay-text">See What's New at the Aurora Art Museum: <a href="exhibitions.html">Current Exhibitions</a></div>
+      </div>
+      </div>
+    </main>
+    <aside> 
+      Hours:
+Tuesday-Friday: 10am-6pm
+Saturday: 10am-8pm
+Sunday: 12pm-5pm
+Closed Mondays and major holidays
+<br>
+Location and Amenities:
+123 Main Street, Harrisburg, PA, 17110
+Includes:
+Cafe & Sculpture Garden
+Gift Shop 
+Accessible facilities
+<br>
+Admission:
+Adults: $12
+Students & Seniors: $8
+Children under 12: Free
+Members: Free
+
+
+
+    </aside>
+    </div>
+    <footer class="site-footer">
+      <div>
+        <strong>Aurora Art Museum</strong>
+        <p>123 Main Street, Harrisburg, PA 17110</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <a href="visit.html">Visit</a>
+        <a href="exhibitions.html">Exhibitions</a>
+        <a href="artist-profiles.html">Collections</a>
+        <a href="about.html">About</a>
+      </nav>
+      <p>&copy; 2026 Aurora Art Museum</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
