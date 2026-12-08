@@ -1,0 +1,354 @@
+:root {
+    --primary-color: #bef0f1;
+    --secondary-color: #79b0bb;
+    --bg-color: #ffffff;
+    --text-color: #000;
+    --button-color: #f9d6d6;
+    --cta-color: #136b7f;
+}
+
+body {
+  font-family: "Palentinto", serif;
+}
+
+.learn-page {
+  min-height: 100vh;
+  background-color: #DCF0F6;
+  background-image:
+    linear-gradient(rgb(220 240 246 / 35%), rgb(220 240 246 / 35%)),
+    url("images/pexels-alejandro-aznar-155337093-18088632.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.join-give-page {
+  min-height: 100vh;
+  background-color: #DCF0F6;
+}
+
+.learn-content,
+.about-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 130px);
+  padding: 2rem 1rem;
+}
+
+.learn-info,
+.about-info {
+  width: min(100%, 760px);
+  padding: clamp(1.5rem, 5vw, 3rem);
+  border-radius: 0.75rem;
+  background-color: #fff;
+  box-shadow: 0 0.5rem 1.5rem rgb(0 0 0 / 15%);
+}
+
+.learn-info h1,
+.about-info h1 {
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.learn-info h2,
+.about-info h2 {
+  margin-top: 1.5rem;
+  font-size: 1.25rem;
+  color: var(--cta-color);
+}
+
+.learn-info ul,
+.about-info ul {
+  margin-bottom: 0;
+}
+
+nav[aria-label="Breadcrumb"] {
+  padding: 0.75rem 1.5rem 0;
+}
+
+.breadcrumb {
+  margin-bottom: 0;
+}
+
+.artist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 280px));
+  justify-content: center;
+  gap: 1.5rem;
+  padding: 0 1rem 2rem;
+}
+
+.artist-grid .card {
+  overflow: hidden;
+  padding: 1rem;
+}
+
+.artist-grid .card > div {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+
+.artist-grid .card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.carousel-layout {
+  display: flex;
+  justify-content: left;
+  align-items: left;
+  padding: 2rem 1rem;
+}
+
+.museum-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 2rem;
+  padding-right: 1rem;
+}
+
+.museum-layout aside {
+  margin-left: auto;
+  min-width: 220px;
+  padding: 2rem 1rem;
+  white-space: pre-line;
+}
+
+.carousel-layout .carousel {
+  flex: 0 1 600px;
+  max-width: 100%;
+}
+
+.carousel-content {
+  width: min(100%, 600px);
+}
+
+.carousel-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  margin-bottom: 1rem;
+}
+
+.carousel-heading h1,
+.carousel-heading h2 {
+  margin: 0;
+}
+
+.below-carousel-image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.image-container {
+  position: relative;
+  margin-top: 1rem;
+}
+
+.overlay-text {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 1rem;
+  background-color: rgb(0 0 0 / 65%);
+  color: #fff;
+}
+
+.overlay-text a {
+  color: #fff;
+  font-weight: 700;
+}
+
+#carouselExampleAutoplaying .carousel-item img {
+  height: clamp(240px, 42vw, 460px);
+  object-fit: contain;
+  background-color: #f8f9fa;
+}
+
+.site-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background-color: #79b0bb;
+}
+
+.site-footer p {
+  margin-bottom: 0;
+}
+
+.site-footer nav {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.site-footer a {
+  color: var(--text-color);
+}
+
+.navbar-logo {
+  display: block;
+  width: 130px;
+  height: 65px;
+  object-fit: cover;
+  object-position: center 55%;
+}
+
+.navbar-ticket-button {
+  background-color: var(--cta-color);
+  border-color: var(--cta-color);
+  color: #fff;
+}
+
+.navbar-ticket-button:hover,
+.navbar-ticket-button:focus {
+  background-color: #0e5363;
+  border-color: #0e5363;
+  color: #fff;
+}
+
+.exhibitions-page {
+  display: grid;
+  grid-template-columns: minmax(0, 900px) minmax(220px, 300px);
+  align-items: start;
+  justify-content: center;
+  gap: 2rem;
+  min-height: calc(100vh - 81px);
+  padding: 2.5rem 1rem;
+  background-color: #DCF0F6;
+}
+
+.exhibitions-carousel {
+  width: 100%;
+  text-align: center;
+}
+
+.exhibitions-info {
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  background-color: var(--secondary-color);
+}
+
+.exhibitions-info h2 {
+  margin-bottom: 0.75rem;
+  font-size: 1.5rem;
+}
+
+.exhibitions-info h3 {
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+  color: var(--cta-color);
+}
+
+.exhibitions-info ul {
+  margin-bottom: 0;
+  padding-left: 1.25rem;
+}
+
+.exhibitions-info li + li {
+  margin-top: 0.35rem;
+}
+
+.exhibitions-carousel .carousel-item img {
+  height: clamp(280px, 55vw, 560px);
+  object-fit: cover;
+  background-color: #f8f9fa;
+}
+
+.exhibitions-carousel .carousel-control-prev,
+.exhibitions-carousel .carousel-control-next {
+  width: 8%;
+}
+
+@media (max-width: 900px) {
+  .exhibitions-page {
+    grid-template-columns: 1fr;
+  }
+
+  .exhibitions-info {
+    width: 100%;
+  }
+}
+
+.side-tab {
+  position: fixed;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%); /* Centers it vertically */
+  background-color: #136b7f;
+  color: white;
+  padding: 12px 16px;
+  border-radius: 0 8px 8px 0;
+  z-index: 1000; /* Keeps it above other content */
+}
+.visit-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 75vh;
+  padding: 2rem;
+}
+
+.visit-info {
+  width: min(100%, 1000px);
+  padding: 2rem;
+  border: 2px solid var(--secondary-color);
+  border-radius: 0.5rem;
+  background-color: #fff;
+  box-shadow: 0 0.5rem 1.5rem rgb(0 0 0 / 10%);
+}
+
+.visit-info > h1 {
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.visit-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 1.5rem;
+}
+
+.visit-details h2 {
+  font-size: 1.25rem;
+  color: var(--cta-color);
+}
+
+.visit-details p {
+  margin-bottom: 0;
+  line-height: 1.7;
+}
+
+.visit-button {
+  display: block;
+  width: fit-content;
+  margin: 2rem auto 0;
+}
+
+/* At the top level of your code */
+@media screen and (width >= 900px) {
+  article {
+    padding: 1rem 3rem;
+  }
+}
+
+/* Nested within another conditional at-rule */
+@supports (display: flex) {
+  @media screen and (width >= 900px) {
+    article {
+      display: flex;
+    }
+  }
+}

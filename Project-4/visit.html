@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visit | Aurora Art Museum</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+  <style>
+        body {
+            background-color: #DCF0F6;
+        }
+        .museum-layout {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            margin-top: 20px;
+        }
+        main.carousel-layout {
+            flex: 3;
+            margin-right: 20px;
+        }
+        aside {
+            flex: 1;
+            background-color: #79b0bb;
+            padding: 15px;
+            border-radius: 5px;
+        }
+    </style>
+    <nav aria-label="Breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item active" aria-current="page">Visit</li>
+      </ol>
+    </nav>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <a class="navbar-brand" href="index.html" aria-label="Aurora Art Museum home">
+    <img src="images/logo3.png" alt="Aurora Art Museum" class="navbar-logo">
+  </a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="navbarNavDropdown">
+    <ul class="navbar-nav">
+      <li class="nav-item active">
+        <a class="nav-link active" href="index.html">Home</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="visit.html" aria-current="page">Visit</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="exhibitions.html">Exhibitions</a>
+      </li>
+      <li class="nav-item dropdown">
+        <button class="nav-link dropdown-toggle btn btn-link" type="button" id="navbarDropdownMenuLink" data-bs-toggle="dropdown" aria-expanded="false">
+          Collections
+        </button>
+        <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+          <a class="dropdown-item" href="artist-profiles.html">Artist Profiles</a>
+        </div>
+      </li>
+      <li class="nav-item dropdown">
+        <button class="nav-link dropdown-toggle btn btn-link" type="button" id="navbarEventsDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+          Events
+        </button>
+        <div class="dropdown-menu" aria-labelledby="navbarEventsDropdown">
+          <a class="dropdown-item" href="learn.html">Learn</a>
+          <a class="dropdown-item" href="join-give.html">Join & Give</a>
+          <a class="dropdown-item" href="about.html">About</a>
+        </div>
+        <div class="side-tab">Visit</div>
+      </li>
+    </ul>
+    <a class="btn navbar-ticket-button ms-lg-auto mt-3 mt-lg-0" href="visit.html">Get Tickets</a>
+  </div>
+</nav>
+    </header>
+    <main class="visit-page">
+      <section class="visit-info" aria-labelledby="visit-info-title">
+        <h1 id="visit-info-title">Plan Your Visit</h1>
+        <div class="visit-details">
+          <section>
+            <h2>Hours</h2>
+            <p>Tuesday-Friday: 10:00 AM-6:00 PM<br>
+              Saturday: 10:00 AM-8:00 PM<br>
+              Sunday: 12:00 PM-5:00 PM<br>
+              Closed Mondays and major holidays</p>
+          </section>
+          <section>
+            <h2>Location</h2>
+            <p>123 Main Street<br>
+              Harrisburg, PA 17110</p>
+            <p>Cafe and sculpture garden, gift shop, and accessible facilities.</p>
+          </section>
+          <section>
+            <h2>Admission</h2>
+            <p>Adults: $12<br>
+              Students and seniors: $8<br>
+              Children under 12: Free<br>
+              Members: Free</p>
+          </section>
+          <section>
+            <h2>Membership</h2>
+            <p>Members enjoy free admission. <a href="join-give.html">Learn about membership</a>.</p>
+          </section>
+        </div>
+        <a class="btn navbar-ticket-button visit-button" href="https://www.google.com/maps/search/?api=1&amp;query=123%20Main%20Street%2C%20Harrisburg%2C%20PA%2017110" target="_blank" rel="noopener noreferrer">Visit Us</a>
+      </section>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+<footer class="site-footer">
+      <div>
+        <strong>Aurora Art Museum</strong>
+        <p>123 Main Street, Harrisburg, PA 17110</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <a href="visit.html">Visit</a>
+        <a href="exhibitions.html">Exhibitions</a>
+        <a href="artist-profiles.html">Collections</a>
+        <a href="about.html">About</a>
+      </nav>
+      <p>&copy; 2026 Aurora Art Museum</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
